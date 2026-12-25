@@ -1,7 +1,10 @@
-import { MessageCircle } from 'lucide-react';
+import { WA_DISPLAY_NUMBER } from '../data/spaData';
+import { buildDirectWhatsAppUrl } from '../utils/booking';
 import { FloatingAuraLogo } from './FloatingAuraLogo';
+import { WhatsAppLogo } from './WhatsAppLogo';
 
 export function Footer() {
+  const directWaUrl = buildDirectWhatsAppUrl();
   return (
     <>
       <footer className="border-t border-gold/15 bg-obsidian-2 py-16 pb-10">
@@ -55,6 +58,17 @@ export function Footer() {
                 <li className="tabular-nums">Masa: 9:30 AM — 10:00 PM (Setiap Hari)</li>
                 <li>Kategori: Wanita Sahaja</li>
                 <li>
+                  <a
+                    href={directWaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 font-medium text-[#25D366] tabular-nums transition-colors hover:text-[#4ade80]"
+                  >
+                    <WhatsAppLogo className="h-4 w-4 shrink-0" />
+                    <span>WhatsApp: {WA_DISPLAY_NUMBER}</span>
+                  </a>
+                </li>
+                <li>
                   <a href="#booking" className="text-gold transition-colors hover:text-gold-bright">
                     Tempahan Rasmi Dalam Talian
                   </a>
@@ -71,12 +85,22 @@ export function Footer() {
       </footer>
 
       <a
-        href="#booking"
-        aria-label="Pergi ke borang tempahan WhatsApp"
-        className="fixed bottom-4 right-4 z-40 inline-flex h-11 items-center gap-2 rounded-full bg-wa px-4 text-xs font-semibold text-white shadow-[0_8px_24px_rgba(22,155,79,0.38)] transition-transform duration-200 hover:-translate-y-0.5 sm:bottom-6 sm:right-6"
+        href={directWaUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-testid="floating-whatsapp-button"
+        aria-label={`WhatsApp Mak Teh terus di ${WA_DISPLAY_NUMBER}`}
+        className="group fixed bottom-4 right-4 z-40 inline-flex h-13 items-center gap-2.5 rounded-full border-2 border-white/85 bg-[#128C4A] p-1.5 text-white shadow-[0_10px_30px_rgba(37,211,102,0.45)] transition-transform duration-200 hover:-translate-y-0.5 hover:bg-[#169B4F] sm:bottom-6 sm:right-6 sm:pr-4"
       >
-        <MessageCircle className="h-4 w-4" aria-hidden="true" />
-        <span className="hidden sm:inline">Tempah WhatsApp</span>
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#25D366] text-white shadow-inner">
+          <WhatsAppLogo className="h-6 w-6" />
+        </span>
+        <span className="hidden flex-col text-left leading-tight sm:flex">
+          <span className="text-[11px] font-bold tracking-wide text-white">WhatsApp Mak Teh</span>
+          <span className="text-[10px] font-medium tabular-nums text-white/90">
+            {WA_DISPLAY_NUMBER}
+          </span>
+        </span>
       </a>
 
       <FloatingAuraLogo />

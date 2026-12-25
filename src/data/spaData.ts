@@ -10,7 +10,8 @@ import type {
   Treatment,
 } from '../types/spa';
 
-export const WA_NUMBER = '60123456789';
+export const WA_NUMBER = '601123853528';
+export const WA_DISPLAY_NUMBER = '011-23853528';
 export const STORAGE_KEY = 'sentuhan_mak_teh_bookings_v1';
 export const DEPOSIT_PERCENT = 0.2;
 

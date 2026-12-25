@@ -206,9 +206,16 @@ export function buildWhatsAppMessage(record: BookingRecord): string {
   ].join('\n');
 }
 
+export function buildDirectWhatsAppUrl(
+  message: string = 'Assalamualaikum Mak Teh, saya ingin bertanya tentang sesi rawatan Sentuhan Mak Teh.',
+  waNumber: string = WA_NUMBER
+): string {
+  const digitsOnly = waNumber.replace(/\D/g, '');
+  return `https://wa.me/${digitsOnly}?text=${encodeURIComponent(message)}`;
+}
+
 export function buildWhatsAppUrl(record: BookingRecord, waNumber: string = WA_NUMBER): string {
-  const message = buildWhatsAppMessage(record);
-  return `https://wa.me/${waNumber}?text=${encodeURIComponent(message)}`;
+  return buildDirectWhatsAppUrl(buildWhatsAppMessage(record), waNumber);
 }
 
 export function loadStoredBookings(fallbackBookings: BookingRecord[]): BookingRecord[] {

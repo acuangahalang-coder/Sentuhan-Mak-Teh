@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  buildDirectWhatsAppUrl,
   buildWhatsAppMessage,
   buildWhatsAppUrl,
   calculateBookingSummary,
@@ -135,7 +136,11 @@ test('createBookingRecord and buildWhatsAppUrl produce sequential ref and encode
   assert.match(msg, /Mandi Air Batu/);
   assert.equal(formatDisplayDate('2026-12-26'), '26 Dis 2026');
 
-  const url = buildWhatsAppUrl(record, '60123456789');
-  assert.ok(url.startsWith('https://wa.me/60123456789?text='));
+  const url = buildWhatsAppUrl(record);
+  assert.ok(url.startsWith('https://wa.me/601123853528?text='));
   assert.ok(url.includes(encodeURIComponent('SMT-20261226-02')));
+
+  const directUrl = buildDirectWhatsAppUrl();
+  assert.ok(directUrl.startsWith('https://wa.me/601123853528?text='));
+  assert.ok(directUrl.includes(encodeURIComponent('Assalamualaikum Mak Teh')));
 });

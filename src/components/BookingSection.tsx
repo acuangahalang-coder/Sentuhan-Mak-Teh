@@ -6,10 +6,10 @@ import {
   Clock,
   Copy,
   MapPin,
-  MessageCircle,
   ShieldCheck,
   Trash2,
 } from 'lucide-react';
+import { WhatsAppLogo } from './WhatsAppLogo';
 import {
   ICE_BATH_ADDON,
   POPULAR_KL_AREAS,
@@ -276,7 +276,7 @@ export function BookingSection({
                       rel="noopener noreferrer"
                       className="inline-flex min-h-12 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-wa px-6 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
                     >
-                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                      <WhatsAppLogo className="h-5 w-5 shrink-0" />
                       <span>Hantar ke WhatsApp Mak Teh</span>
                     </a>
                     <button
@@ -769,7 +769,7 @@ export function BookingSection({
                                 rel="noopener noreferrer"
                                 className="inline-flex min-h-9 items-center gap-1.5 rounded-full bg-wa px-3.5 py-1.5 text-xs font-semibold text-white hover:brightness-105"
                               >
-                                <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                                <WhatsAppLogo className="h-4 w-4 shrink-0" />
                                 <span>WhatsApp</span>
                               </a>
 
