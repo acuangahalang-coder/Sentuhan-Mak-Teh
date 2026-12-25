@@ -1,0 +1,6 @@
+{
+  "name": "Sentuhan Mak Teh",
+  "description": "Laman web spa premium Sentuhan Mak Teh — urut tradisional Melayu & terapi Aura Reiki eksklusif wanita di Kuala Lumpur dengan sistem tempahan rawatan dalam talian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
