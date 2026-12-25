@@ -134,7 +134,7 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
     year: 'Keahlian Profesional',
     title: 'Pengamal Berdaftar AAMC & PPARM',
     description:
-      'Berdaftar secara rasmi di bawah Aura Academy Mastery Centre (AAMC) dan Persatuan Pengamal Aura Reiki Malaysia (PPARM) demi mengekalkan etika rawatan yang selamat dan berintegriti.',
+      'Berdaftar secara rasmi di bawah Academy of Alternative Medicines Centre (AAMC) dan Persatuan Perubatan Aura Reiki Malaysia (PPARM) demi mengekalkan etika rawatan yang selamat dan berintegriti.',
   },
   {
     year: 'Kini — 2026/2027',

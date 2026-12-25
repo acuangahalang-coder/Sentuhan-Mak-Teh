@@ -90,7 +90,7 @@ export function ServicesSection({
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 text-xs text-muted">
-                    <span className="font-display text-lg font-semibold tabular-nums text-gold">
+                    <span className="font-display text-lg font-semibold lining-nums tabular-nums text-gold">
                       {treatment.code}.
                     </span>
                     <span className="font-medium text-gold/90">{treatment.shortTag}</span>
@@ -111,7 +111,7 @@ export function ServicesSection({
 
                 <div className="mt-7 border-t border-gold/12 pt-5">
                   <div className="flex items-baseline gap-1.5">
-                    <span className="font-display text-3xl font-bold tabular-nums text-gold">
+                    <span className="font-display text-3xl font-bold lining-nums tabular-nums text-gold">
                       RM{treatment.priceRm}
                     </span>
                     <span className="text-xs text-muted">/ sesi</span>
@@ -175,7 +175,7 @@ export function ServicesSection({
                 <div className="flex flex-col justify-between border-t border-rose/15 pt-6 lg:col-span-4 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
                   <div>
                     <div className="text-xs text-muted">Tambahan bersama mana-mana rawatan</div>
-                    <div className="mt-1 font-display text-4xl font-bold tabular-nums text-gold">
+                    <div className="mt-1 font-display text-4xl font-bold lining-nums tabular-nums text-gold">
                       + RM{ICE_BATH_ADDON.priceRm}
                     </div>
                   </div>

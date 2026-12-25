@@ -232,7 +232,7 @@ export function BookingSection({
                     </div>
                     <div>
                       <dt className="text-xs text-muted">Anggaran Jumlah</dt>
-                      <dd className="font-display text-xl font-bold tabular-nums text-gold">
+                      <dd className="font-display text-xl font-bold lining-nums tabular-nums text-gold">
                         RM{confirmedRecord.totalPriceRm}{' '}
                         <span className="font-body text-xs font-normal text-muted">
                           ({confirmedRecord.totalDurationMinutes} minit)
@@ -642,7 +642,7 @@ export function BookingSection({
                   <span className="text-sm font-medium text-mist">Anggaran Jumlah</span>
                   <span
                     data-testid="booking-total-price"
-                    className="font-display text-4xl font-bold tabular-nums text-gold"
+                    className="font-display text-4xl font-bold lining-nums tabular-nums text-gold"
                   >
                     RM{summary.totalPriceRm}
                   </span>
@@ -757,7 +757,7 @@ export function BookingSection({
                         </div>
 
                         <div className="flex flex-col items-start gap-3 md:items-end">
-                          <div className="font-display text-2xl font-bold tabular-nums text-gold">
+                          <div className="font-display text-2xl font-bold lining-nums tabular-nums text-gold">
                             RM{item.totalPriceRm}
                           </div>
 

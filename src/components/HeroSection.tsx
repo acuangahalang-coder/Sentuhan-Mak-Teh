@@ -233,9 +233,9 @@ export function HeroSection() {
                 </div>
               </div>
 
-              <p className="mt-3.5 text-center text-xs leading-snug text-mist/80">
+              <p className="mt-3 rounded-xl border border-gold/15 bg-obsidian/65 px-3 py-1.5 text-center text-xs leading-snug text-mist/90 backdrop-blur-sm">
                 Istiadat Konvokesyen Master in Aura Reiki ·{' '}
-                <span className="whitespace-nowrap text-gold">Hotel Puri Pujangga, UKM Bangi</span>
+                <span className="whitespace-nowrap text-gold-bright">Hotel Puri Pujangga, UKM Bangi</span>
               </p>
             </div>
           </div>
